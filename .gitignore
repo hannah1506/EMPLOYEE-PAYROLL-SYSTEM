@@ -1,0 +1,28 @@
+# Java compiled class files
+*.class
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# Build / output folders
+/out/
+/target/
+/bin/
+
+# IDE project files
+.vscode/
+.idea/
+*.iml
+
+# OS system files
+Thumbs.db
+.DS_Store
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Serialized employee data (do not upload)
+employees.dat
